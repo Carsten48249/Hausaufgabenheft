@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hausaufgabenheft</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Hausaufgabenheft</h1>
+    <section class="card" id="login-card">
+      <h2>Benutzer</h2>
+      <div class="form-row">
+        <label for="username">Username</label>
+        <input type="text" id="username" placeholder="Dein Benutzername" />
+      </div>
+      <button id="login-button">Anmelden</button>
+    </section>
+
+    <section class="card hidden" id="todo-card">
+      <div class="flex-row">
+        <h2 id="greeting"></h2>
+        <button id="logout-button" class="secondary">Abmelden</button>
+      </div>
+      <div class="task-form">
+        <h3 id="form-title">Neue Hausaufgabe</h3>
+        <div class="form-row">
+          <label for="subject">Fach</label>
+          <input type="text" id="subject" placeholder="z. B. Mathe" />
+        </div>
+        <div class="form-row">
+          <label for="topic">Thema</label>
+          <input type="text" id="topic" placeholder="z. B. Gleichungen" />
+        </div>
+        <div class="form-row">
+          <label for="description">Beschreibung / Aufgabe</label>
+          <textarea id="description" rows="3" placeholder="Aufgabe beschreiben..."></textarea>
+        </div>
+        <div class="form-row">
+          <label for="dueDate">Fälligkeit</label>
+          <input type="date" id="dueDate" />
+        </div>
+        <div class="form-actions">
+          <button id="add-task-button">Speichern</button>
+          <button id="cancel-edit-button" class="secondary hidden">Bearbeitung abbrechen</button>
+        </div>
+      </div>
+
+      <div class="task-list">
+        <h3>Meine Hausaufgaben</h3>
+        <div id="tasks"></div>
+      </div>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
